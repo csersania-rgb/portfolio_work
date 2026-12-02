@@ -3,11 +3,165 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="css/work_variables.css">
-    <link rel="stylesheet" href="css/work_style.css">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/style.css">
     <title>Document</title>
 </head>
 <body>
+    <header>
+        <nav class="navbar">
+            <div class="navbar__container">
+                <img src="img/logo.png" alt="" width="69" height="37" class="navbar__logo">
+                <ul class="navbar__list">
+                    <li class="navbar__item"><a class="navbar__link" href="work.html">Work</a></li>
+                    <li class="navbar__item"><a class="navbar__link" href="">About</a></li>
+                    <li class="navbar__item"><a class="navbar__link" href="">Contact</a></li>
+                    <li class="navbar__item"><a class="navbar__link" href="">Other</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section class="hero">
+            <div class="hero__container">
+                <div class="hero__content">
+                    <h1 class="hero__title">
+                        I'm Arnau Ros, a graphic designer & content creator based in Barcelona. 
+                        <a href="#" class="hero__link">Available</a> for freelance & collaborations.
+                    </h1>
+                </div>
+                <div class="hero__image-wrapper">
+                    <img src="img/bird.png" alt="Bird" class="hero__image">
+                </div>
+            </div>
+        </section>
 
+        <section class="contact">
+            <div class="section-container">
+                <div class="section-header">
+                    <h2 class="section-title">Say Hello</h2>
+                </div>
+                <div class="contact__grid">
+                    <div class="contact__text">
+                        <p>Looking to start a new project or just want to say hi? Send me an email and I'll do my best to reply within 24 hrs!</p>
+                        <p>If contact forms aren't your thing... send me an email at <a href="mailto:hello@arnaau.design" class="contact__email">hello@arnaau.design</a></p>
+                    </div>
+                    <form class="contact__form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="fname">Name*</label>
+                                <input type="text" id="fname" name="fname" placeholder="First Name">
+                            </div>
+                            <div class="form-group">
+                                <label for="lname"></label>
+                                <input type="text" id="lname" name="lname" placeholder="Last Name">
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="inquiry">Inquiry*</label>
+                                <select id="inquiry" name="inquiry">
+                                    <option value="" disabled selected>Collab/Client</option>
+                                    <option value="collab">Collab</option>
+                                    <option value="client">Client</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email*</label>
+                                <input type="email" id="email" name="email" placeholder="hello@arnaau.design">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message*</label>
+                            <textarea id="message" name="message" placeholder="Hello..." rows="5"></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn">Send</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <section class="testimonials">
+            <div class="section-container">
+                <div class="section-header">
+                    <h2 class="section-title">What Clients Say</h2>
+                </div>
+                <div class="testimonials__slider">
+                    <button class="slider-btn" aria-label="Previous">
+                    </button>
+                    <div class="testimonials__content">
+                        <p class="testimonial-quote">"I rehired Arnau to do some additional design work for my private label brand. Again, he was creative and efficient in bringing my ideas to fruition. Thanks Arnau"</p>
+                        <p class="testimonial-author">— Ronald Weasley<br><span class="testimonial-role">CEO</span></p>
+                    </div>
+                    <button class="slider-btn" aria-label="Next">
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <section class="recent-blogs">
+            <div class="section-container-blog">
+                <div class="section-header section-header--center">
+                    <h2 class="section-title">Recent Blogs</h2>
+                </div>
+                <div class="blogs__grid">
+                    <article class="blog-card">
+                        <h3 class="blog-title">The ULTIMATE Figma UI Kit (Tailwind-Figma)</h3>
+                        <span class="blog-date">24.09.21</span>
+                        <a href="#" class="blog-link">See Now</a>
+                    </article>
+                    <article class="blog-card">
+                        <h3 class="blog-title">The ULTIMATE Figma UI Kit (Tailwind-Figma)</h3>
+                        <span class="blog-date">24.09.21</span>
+                        <a href="#" class="blog-link">See Now</a>
+                    </article>
+                    <article class="blog-card">
+                        <h3 class="blog-title">The ULTIMATE Figma UI Kit (Tailwind-Figma)</h3>
+                        <span class="blog-date">24.09.21</span>
+                        <a href="#" class="blog-link">See Now</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="newsletter">
+            <div class="section-container">
+                <div class="newsletter__content">
+                    <h2 class="newsletter__title">Join the Newsletter!</h2>
+                    <p class="newsletter__subtitle">You'll receive an email every once in a while about new products, courses, and videos!</p>
+                    
+                    <form class="newsletter__form">
+                        <input type="email" placeholder="name@example.com" class="newsletter__input" required>
+                        <button type="submit" class="newsletter__btn" aria-label="Subscribe">
+                        </button>
+                    </form>
+                    
+                    <p class="newsletter__disclaimer">
+                        We'll never share your details. See our <a href="#">Privacy Policy</a>
+                    </p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="section-container footer__container">
+            <div class="footer__left">
+                <img src="img/logo.png" alt="Logo" class="footer__logo">
+                <span class="footer__copyright">© 2021 Arnau Ros, LLC. All rights reserved.</span>
+            </div>
+            <div class="footer__socials">
+                <a href="#" aria-label="Facebook">
+                    <img src="img/facebook.png">
+                </a>
+                <a href="#" aria-label="Twitter">
+                    <img src="img/twitter.png">
+                </a>
+                <a href="#" aria-label="Dribbble">
+                    <img src="img/dribble.png">
+                </a>
+            </div>
+        </div>
+    </footer>
 </body>
 </html>
