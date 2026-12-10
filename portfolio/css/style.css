@@ -743,3 +743,149 @@ body {
     font-size: 18px;
     color: var(--primary-text-color);
 }
+
+@media (max-width: 768px) {
+  .navbar__container {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .navbar__list {
+    margin: 0;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .hero {
+    padding-top: 40px;
+    padding-bottom: 40px;
+  }
+
+  .hero__content {
+    max-width: 100%;
+    margin-bottom: 32px;
+  }
+
+  .hero__title {
+    font-size: 38px;
+  }
+
+  .hero__image-wrapper {
+    position: static;
+    transform: none;
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .projects__grid {
+    flex-direction: column;
+  }
+
+  .content-creation__grid,
+  .about-me__grid,
+  .contact__grid,
+  .project-details__info,
+  .project-details__image-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .about-me__grid {
+    margin-top: 40px;
+  }
+
+  .content-creation__text,
+  .about-me__text {
+    font-size: 20px;
+  }
+
+  .blogs__grid {
+    flex-direction: column;
+  }
+
+  .blog-card {
+    padding: 24px 0;
+    border-left: none;
+    border-bottom: 2px solid var(--primary-text-color);
+  }
+
+  .blog-card:last-child {
+    border-bottom: none;
+  }
+
+  .project-details__hero,
+  .project-details__info {
+    margin-bottom: 50px;
+  }
+
+  .project-details__img {
+    height: auto;
+    max-height: 450px;
+  }
+}
+
+@media (max-width: 480px) {
+  .navbar__list {
+    gap: 12px;
+  }
+
+  .hero__title {
+    font-size: 28px;
+  }
+
+  .hero__link {
+    text-underline-offset: 4px;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .submit-btn {
+    width: 100%;
+    text-align: center;
+  }
+
+  .testimonials__slider {
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+
+  .testimonials__content {
+    order: -1;
+    width: 100%;
+  }
+
+  .newsletter__form {
+    flex-direction: column;
+    max-height: none;
+    gap: 12px;
+    padding: 0 16px;
+  }
+
+  .newsletter__input {
+    margin-right: 0;
+    width: 100%;
+  }
+
+  .newsletter__btn {
+    width: 100%;
+    padding: 14px;
+  }
+
+  .footer__container {
+    flex-direction: column;
+    gap: 20px;
+    text-align: center;
+  }
+
+  .footer__left {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .more-projects__grid {
+    grid-template-columns: 1fr;
+  }
+}
